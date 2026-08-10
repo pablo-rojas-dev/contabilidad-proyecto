@@ -1,3 +1,5 @@
+![Banner](./contabilidad-proyecto-banner.png)
+
 # Contabilidad Proyecto
 Dashboard desarrollado en Excel para gestionar de forma general la contabilidad. A través de su interfaz permite:
 
